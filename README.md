@@ -33,6 +33,8 @@ All RAW decoding, image grading, and JPEG encoding run **100% locally in your br
 ## Architecture
 
 ```text
+public/
+└── favicon.svg                # CHROMA.RAW SVG brand favicon
 src/
 ├── components/
 │   ├── AdjustmentsPanel.tsx   # Tone curve SVG, Light, WB, Split Tone, HSL, Finishing
@@ -116,3 +118,6 @@ Because `CHROMA.RAW` is a purely static webapp, you can deploy the `dist/` folde
   - Added single-RAW IndexedDB cache and `localStorage`-backed Reference Image Library with drag-and-drop upload and storage usage bar.
   - Crafted obsidian darkroom UI with Sony Alpha vermilion accents, split-wipe before/after preview, floating histogram HUD, and Settings modal.
   - Added 12 passing Vitest unit tests and verified clean production build (`dist/` with emitted worker and WASM assets).
+- **Favicon & Theme Color**:
+  - Added bespoke CHROMA.RAW SVG favicon ([public/favicon.svg](public/favicon.svg)) matching the Sony Alpha vermilion darkroom emblem.
+  - Linked `/favicon.svg` and added `#09090b` `theme-color` meta tag in [index.html](index.html).
